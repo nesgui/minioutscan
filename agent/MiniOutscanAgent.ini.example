@@ -1,0 +1,9 @@
+# Valeurs par defaut = stack locale (docker compose) : API sur le port 8000, secret commun .env.example
+# Copier ou renommer en MiniOutscanAgent.ini (voir README agent). En production : changer les deux.
+
+[agent]
+api_url = http://127.0.0.1:8000
+secret = changeme_agent_secret
+once = true
+
+# interval = 86400
